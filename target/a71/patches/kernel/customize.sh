@@ -1,6 +1,6 @@
-KERNEL_REPO="https://github.com/pascua28/android_kernel_samsung_sm7150/releases/latest/download"
+KERNEL_REPO="https://github.com/SAM-715-ID/Bekicot_build/releases/download/20260818-084710"
 
-LOG "- Downloading Prime kernel"
+LOG "- Downloading kernel"
 if [ -f "$WORK_DIR/kernel/boot.img" ]; then
     EVAL "rm -f \"$WORK_DIR/kernel/boot.img\""
 fi
